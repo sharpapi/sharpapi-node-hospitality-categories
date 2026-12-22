@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-hospitality-categories",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SharpAPI.com Node.js SDK for generating hospitality product categories",
   "main": "src/index.js",
   "scripts": {
